@@ -3,7 +3,12 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Закрывающий тег</title>
+    <meta name="theme-color" content="#1a1a1a" />
+    <meta name="description" content="История обучения: восемь моментов на пути к новой профессии." />
+    <title>Закрывающий тег — мой путь</title>
+    <link rel="icon" href="./images/favicon.ico" sizes="any" />
+    <link rel="icon" href="./images/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./images/icon-180.png" />
     <link rel="stylesheet" href="./fonts/fonts.css" />
     <link rel="stylesheet" href="./styles/variables.css" />
     <link rel="stylesheet" href="./styles/globals.css" />
@@ -11,8 +16,174 @@
     <link rel="stylesheet" href="./styles/animations.css" />
   </head>
   <body class="page">
-    <header class="header"></header>
-    <main></main>
-    <script src="./scripts/like.js"></script>
+    <header class="header content-width">
+      <a class="header__logo" href="#" aria-label="На главную">&lt;/закрывающий тег&gt;</a>
+      <h1 class="header__title">Моменты, которые<br />собрали меня</h1>
+      <p class="header__subtitle">история одного обучения</p>
+    </header>
+
+    <main class="content-width">
+      <section class="cards" aria-label="Моменты моего обучения">
+        <article class="card">
+          <h2 class="card__title">Начало пути</h2>
+          <div class="card__image-wrap">
+            <img class="card__image filter-start" src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=85" alt="Рабочее место с ноутбуком и блокнотом" />
+            <span class="card__label">интерес</span>
+          </div>
+          <div class="card__body">
+            <p>Сначала всё казалось огромным и немного непонятным. Но любопытство оказалось сильнее страха: я открыл редактор кода и решил разобраться, как устроен интернет.</p>
+            <p>Первый шаг редко бывает идеальным. Главное — наконец его сделать.</p>
+          </div>
+          <div class="card__actions">
+            <button class="card__like-button" type="button" aria-label="Поставить лайк" aria-pressed="false">
+              <svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
+                <g class="heart">
+                  <path class="contour" d="M20 33S2 22 2 11.5C2 1 14-1 20 8 26-1 38 1 38 11.5 38 22 20 33 20 33Z" fill="var(--contour-color)" />
+                  <path class="main-body" d="M20 30S4 20 4 11.5C4 3 14 1 20 10 26 1 36 3 36 11.5 36 20 20 30 20 30Z" fill="transparent" />
+                  <path class="core" d="M20 27S7 18 7 11.5C7 5 15 4 20 12 25 4 33 5 33 11.5 33 18 20 27 20 27Z" fill="transparent" />
+                </g>
+                <path class="sparks" d="M2 3 0 1M37 3l2-2M1 18l-1 1M38 18l1 1M20 0v-2" />
+              </svg>
+            </button>
+            <button class="button card__like-text" type="button"><span class="button__text">Like</span></button>
+          </div>
+        </article>
+
+        <article class="card">
+          <h2 class="card__title">Первые ошибки</h2>
+          <div class="card__image-wrap">
+            <img class="card__image filter-errors" src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=1200&q=85" alt="Строки программного кода на экране" />
+            <span class="card__label">растерянность</span>
+          </div>
+          <div class="card__body">
+            <p>Ошибки появлялись чаще, чем хотелось бы. Иногда одна пропущенная скобка могла остановить всю работу, а сообщение консоли казалось загадкой.</p>
+            <p>Постепенно я понял: ошибка — не провал, а подсказка, если научиться её читать.</p>
+          </div>
+          <div class="card__actions">
+            <button class="card__like-button" type="button" aria-label="Поставить лайк" aria-pressed="false"><svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true"><g class="heart"><path class="contour" d="M20 33S2 22 2 11.5C2 1 14-1 20 8 26-1 38 1 38 11.5 38 22 20 33 20 33Z" fill="var(--contour-color)"/><path class="main-body" d="M20 30S4 20 4 11.5C4 3 14 1 20 10 26 1 36 3 36 11.5 36 20 20 30 20 30Z" fill="transparent"/><path class="core" d="M20 27S7 18 7 11.5C7 5 15 4 20 12 25 4 33 5 33 11.5 33 18 20 27 20 27Z" fill="transparent"/></g><path class="sparks" d="M2 3 0 1M37 3l2-2M1 18l-1 1M38 18l1 1M20 0v-2"/></svg></button>
+            <button class="button card__like-text" type="button"><span class="button__text">Like</span></button>
+          </div>
+        </article>
+
+        <article class="card">
+          <h2 class="card__title">Когда получилось</h2>
+          <div class="card__image-wrap">
+            <img class="card__image filter-win" src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=85" alt="Ноутбук на рабочем столе" />
+            <span class="card__label">облегчение</span>
+          </div>
+          <div class="card__body">
+            <p>Первый самостоятельно работающий проект запомнился особенно. Он был небольшим, зато каждая строчка в нём была результатом моих собственных попыток.</p>
+            <p>В этот момент стало ясно, что сложные вещи тоже можно освоить.</p>
+          </div>
+          <div class="card__actions">
+            <button class="card__like-button" type="button" aria-label="Поставить лайк" aria-pressed="false"><svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true"><g class="heart"><path class="contour" d="M20 33S2 22 2 11.5C2 1 14-1 20 8 26-1 38 1 38 11.5 38 22 20 33 20 33Z" fill="var(--contour-color)"/><path class="main-body" d="M20 30S4 20 4 11.5C4 3 14 1 20 10 26 1 36 3 36 11.5 36 20 20 30 20 30Z" fill="transparent"/><path class="core" d="M20 27S7 18 7 11.5C7 5 15 4 20 12 25 4 33 5 33 11.5 33 18 20 27 20 27Z" fill="transparent"/></g><path class="sparks" d="M2 3 0 1M37 3l2-2M1 18l-1 1M38 18l1 1M20 0v-2"/></svg></button>
+            <button class="button card__like-text" type="button"><span class="button__text">Like</span></button>
+          </div>
+        </article>
+
+        <article class="card">
+          <h2 class="card__title">Новый уровень</h2>
+          <div class="card__image-wrap">
+            <img class="card__image filter-focus" src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=85" alt="Команда работает вместе за компьютерами" />
+            <span class="card__label">уверенность</span>
+          </div>
+          <div class="card__body">
+            <p>Со временем отдельные знания начали складываться в систему. Я стал быстрее находить нужную информацию и увереннее подходить к незнакомым задачам.</p>
+            <p>Самое приятное — замечать собственный прогресс.</p>
+          </div>
+          <div class="card__actions">
+            <button class="card__like-button" type="button" aria-label="Поставить лайк" aria-pressed="false"><svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true"><g class="heart"><path class="contour" d="M20 33S2 22 2 11.5C2 1 14-1 20 8 26-1 38 1 38 11.5 38 22 20 33 20 33Z" fill="var(--contour-color)"/><path class="main-body" d="M20 30S4 20 4 11.5C4 3 14 1 20 10 26 1 36 3 36 11.5 36 20 20 30 20 30Z" fill="transparent"/><path class="core" d="M20 27S7 18 7 11.5C7 5 15 4 20 12 25 4 33 5 33 11.5 33 18 20 27 20 27Z" fill="transparent"/></g><path class="sparks" d="M2 3 0 1M37 3l2-2M1 18l-1 1M38 18l1 1M20 0v-2"/></svg></button>
+            <button class="button card__like-text" type="button"><span class="button__text">Like</span></button>
+          </div>
+        </article>
+
+        <article class="card">
+          <h2 class="card__title">Работа в команде</h2>
+          <div class="card__image-wrap">
+            <img class="card__image filter-team" src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1200&q=85" alt="Люди обсуждают совместную работу" />
+            <span class="card__label">поддержка</span>
+          </div>
+          <div class="card__body">
+            <p>Обсуждения, совместные задачи и чужой взгляд на код помогают увидеть то, что сам мог пропустить. Учиться вместе бывает и легче, и интереснее.</p>
+            <p>Хорошая команда не отменяет самостоятельность, а усиливает её.</p>
+          </div>
+          <div class="card__actions">
+            <button class="card__like-button" type="button" aria-label="Поставить лайк" aria-pressed="false"><svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true"><g class="heart"><path class="contour" d="M20 33S2 22 2 11.5C2 1 14-1 20 8 26-1 38 1 38 11.5 38 22 20 33 20 33Z" fill="var(--contour-color)"/><path class="main-body" d="M20 30S4 20 4 11.5C4 3 14 1 20 10 26 1 36 3 36 11.5 36 20 20 30 20 30Z" fill="transparent"/><path class="core" d="M20 27S7 18 7 11.5C7 5 15 4 20 12 25 4 33 5 33 11.5 33 18 20 27 20 27Z" fill="transparent"/></g><path class="sparks" d="M2 3 0 1M37 3l2-2M1 18l-1 1M38 18l1 1M20 0v-2"/></svg></button>
+            <button class="button card__like-text" type="button"><span class="button__text">Like</span></button>
+          </div>
+        </article>
+
+        <article class="card">
+          <h2 class="card__title">Сложный этап</h2>
+          <div class="card__image-wrap">
+            <img class="card__image filter-hard" src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=1200&q=85" alt="Открытый ежедневник с заметками" />
+            <span class="card__label">упорство</span>
+          </div>
+          <div class="card__body">
+            <p>Бывали дни, когда задача не поддавалась, а прогресс будто остановился. В такие моменты помогали перерыв, план и возвращение к проблеме с холодной головой.</p>
+            <p>Настойчивость — это тоже навык, который тренируется.</p>
+          </div>
+          <div class="card__actions">
+            <button class="card__like-button" type="button" aria-label="Поставить лайк" aria-pressed="false"><svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true"><g class="heart"><path class="contour" d="M20 33S2 22 2 11.5C2 1 14-1 20 8 26-1 38 1 38 11.5 38 22 20 33 20 33Z" fill="var(--contour-color)"/><path class="main-body" d="M20 30S4 20 4 11.5C4 3 14 1 20 10 26 1 36 3 36 11.5 36 20 20 30 20 30Z" fill="transparent"/><path class="core" d="M20 27S7 18 7 11.5C7 5 15 4 20 12 25 4 33 5 33 11.5 33 18 20 27 20 27Z" fill="transparent"/></g><path class="sparks" d="M2 3 0 1M37 3l2-2M1 18l-1 1M38 18l1 1M20 0v-2"/></svg></button>
+            <button class="button card__like-text" type="button"><span class="button__text">Like</span></button>
+          </div>
+        </article>
+
+        <article class="card">
+          <h2 class="card__title">Вижу результат</h2>
+          <div class="card__image-wrap">
+            <img class="card__image filter-result" src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85" alt="Светлый современный офис" />
+            <span class="card__label">гордость</span>
+          </div>
+          <div class="card__body">
+            <p>Оглядываясь назад, я вижу не только готовые работы, но и путь к ним: вопросы, эксперименты, исправления и маленькие победы.</p>
+            <p>Теперь я знаю, что способен разобраться в гораздо большем, чем думал в начале.</p>
+          </div>
+          <div class="card__actions">
+            <button class="card__like-button" type="button" aria-label="Поставить лайк" aria-pressed="false"><svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true"><g class="heart"><path class="contour" d="M20 33S2 22 2 11.5C2 1 14-1 20 8 26-1 38 1 38 11.5 38 22 20 33 20 33Z" fill="var(--contour-color)"/><path class="main-body" d="M20 30S4 20 4 11.5C4 3 14 1 20 10 26 1 36 3 36 11.5 36 20 20 30 20 30Z" fill="transparent"/><path class="core" d="M20 27S7 18 7 11.5C7 5 15 4 20 12 25 4 33 5 33 11.5 33 18 20 27 20 27Z" fill="transparent"/></g><path class="sparks" d="M2 3 0 1M37 3l2-2M1 18l-1 1M38 18l1 1M20 0v-2"/></svg></button>
+            <button class="button card__like-text" type="button"><span class="button__text">Like</span></button>
+          </div>
+        </article>
+
+        <article class="card">
+          <h2 class="card__title">Продолжение следует</h2>
+          <div class="card__image-wrap">
+            <img class="card__image filter-next" src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=85" alt="Рабочее пространство для новых проектов" />
+            <span class="card__label">предвкушение</span>
+          </div>
+          <div class="card__body">
+            <p>Финал проекта — не финал обучения. Впереди новые инструменты, идеи и задачи, которые сегодня могут казаться сложными.</p>
+            <p>Я закрываю этот тег, но не закрываю путь.</p>
+          </div>
+          <div class="card__actions">
+            <button class="card__like-button" type="button" aria-label="Поставить лайк" aria-pressed="false"><svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true"><g class="heart"><path class="contour" d="M20 33S2 22 2 11.5C2 1 14-1 20 8 26-1 38 1 38 11.5 38 22 20 33 20 33Z" fill="var(--contour-color)"/><path class="main-body" d="M20 30S4 20 4 11.5C4 3 14 1 20 10 26 1 36 3 36 11.5 36 20 20 30 20 30Z" fill="transparent"/><path class="core" d="M20 27S7 18 7 11.5C7 5 15 4 20 12 25 4 33 5 33 11.5 33 18 20 27 20 27Z" fill="transparent"/></g><path class="sparks" d="M2 3 0 1M37 3l2-2M1 18l-1 1M38 18l1 1M20 0v-2"/></svg></button>
+            <button class="button card__like-text" type="button"><span class="button__text">Like</span></button>
+          </div>
+        </article>
+      </section>
+
+      <section class="save-section" aria-label="Сохранить воспоминания">
+        <button class="button save-button" type="button" data-open-dialog>
+          <svg class="save-button__icon" aria-hidden="true"><use href="./svg/floppy.svg#floppy"></use></svg>
+          <span class="button__text">Сохранить на память</span>
+        </button>
+      </section>
+    </main>
+
+    <dialog class="dialog" aria-labelledby="dialog-title">
+      <div class="dialog__content">
+        <svg class="dialog__icon" aria-hidden="true"><use href="./svg/floppy.svg#floppy"></use></svg>
+        <h2 class="dialog__title" id="dialog-title">Внимание!</h2>
+        <p class="dialog__text">Вы действительно хотите сохранить эти моменты на память?</p>
+      </div>
+      <form method="dialog" class="dialog__form">
+        <button class="button dialog__button" type="submit"><span class="button__text">ОК</span></button>
+      </form>
+    </dialog>
+
+    <footer class="footer content-width">
+      <p>Закрывающий тег — история продолжается.</p>
+    </footer>
+    <script src="./scripts/like.js" defer></script>
   </body>
 </html>
